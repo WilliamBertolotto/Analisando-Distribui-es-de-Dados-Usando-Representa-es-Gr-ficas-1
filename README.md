@@ -1,1 +1,1 @@
-# Analisando-Distribui-es-de-Dados-Usando-Representa-es-Gr-ficas-1
+# Analisando Distribuições de Dados Usando Representações Gráficas
