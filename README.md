@@ -1,0 +1,1 @@
+# Analisando-Distribui-es-de-Dados-Usando-Representa-es-Gr-ficas-1
